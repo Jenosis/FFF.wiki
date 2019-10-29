@@ -18,3 +18,6 @@
   Description: Aqua colored brick
   How to Get: Aquamarine and 20 Stone at a Furnace
 
+* Beanstalk Block
+  Description: A viney block
+  How to Get: Obtain it from a Green Capsule
