@@ -21,3 +21,79 @@
 * Beanstalk Block
   Description: A viney block
   How to Get: Obtain it from a Green Capsule
+
+* Blinkroot Block
+ Description: a yellow speckled herb block
+ How to Get: 1 Blinkroot at a Work Bench
+
+* Blue Flower Block
+ Description: a blue lotus block
+ How to Get: 1 Weirdly Colored Petal at a Work Bench
+
+* Blue Flower Brick
+ Description: a vibrant blue brick
+ How to Get: Weirdly Colored petal and Stone at a Furnace
+
+* Chalcedony Brick
+ Description: a multicolored gem brick
+ How to Get: Chalcedony and Stone at a Furnace
+
+* Chalcedony Gemspark
+ Description: a pink and blue gemspark block
+ How to Get: Chalcedony and 20 Glass at a Work Bench
+
+* Chalchum
+ Description: a marble white ore
+ How to Get: use Celestial Blossom and find a white spot in the Cavern layer
+
+* Chalchum Brick
+ Description: a white metal brick
+ How to Get: Chalchum and Stone at an Aegis Contraption
+
+* Chocolate Block
+ Description: a sweet dark brown block
+ How to Get: Obtain forma Pink Capsule
+
+* Cotton Candy Block
+ Description: a sweet pink block
+ How to Get: Obtain from a Pink Capsule
+
+* Crystal Rafter
+ Description: a colorful climbing rope
+ How to Get: Crystal Block at a Work Bench
+
+* Curtain
+ Description: a purple silky curtain
+ How to Get: Silk at a Loom
+
+* Daybloom Block
+ Description: a cheerful yellow flower block
+ How to Get: Daybloom at a Work Bench
+
+* Deathweed Block
+ Description: a dreadfully gloomy purple block
+ How to Get: Deathweed at a Work Bench
+
+* Diamond Brick
+ Description: a sparkly white gem brick
+ How to Get: Diamond and Stone at a Furnace
+
+* Emerald Brick
+ Description: a verdian gem brick
+ How to Get: Emerald and Stone at a Furnace
+
+* Fireblossom Block
+ Description: a fiery orange herb block
+ How to Get: Fireblossomat a Work Bench
+
+* Florawood
+ Description: a viney and flowery block
+ How to Get: chop down a flower tree in the Flower Biome
+
+* Living Flower Stem
+ Description: a thick, green stalk
+ How to Get: placed with Florawood in Living Stem Wand
+
+* Golden Chain
+ Description: a golden chain used to climb
+ How to Get: Drops from Pirates
