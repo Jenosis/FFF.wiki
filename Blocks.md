@@ -94,6 +94,10 @@
  Description: a thick, green stalk
  How to Get: placed with Florawood in Living Stem Wand
 
+* Petal Block
+ Description: bright pink flower block
+ How to Get: place down Florawood using the Living Petal Wand
+
 * Golden Chain
  Description: a golden chain used to climb
  How to Get: Drops from Pirates
@@ -110,6 +114,30 @@
  Description: a rusty metallic block
  How to Get: Iron Ore and Stone at a Furnace
 
-*Jam Platform
+* Jam Platform
  Description: a yellow jam lid platform
  How to Get: Jam at a Canning Station
+
+* Kelp Block
+ Description: a green seaweed block
+ How to Get: Obtained from Seafoam Capsule
+
+* Lead Brick
+ Description: a blue-ish metal brick
+ How to Get: Lead Ore and Stone at a Furnace
+
+* Living Boreal Wood/Leaf
+ Description: pine themed blocks
+ How to Get: Use Living Boreal Wands
+
+* Living Dynasty Wood/Leaf
+ Description: Reddish wood and leaf blocks
+ How to Get: Use Living Dynasty Wands
+
+* Living Ebonwood Wood/Leaf
+ Description: unsightly purple blocks
+ How to Get:Use Living Ebonwood Wands
+
+* Living Palm Wood/Leaf
+ Description: yellow wood and green palm leaves
+ How to Get: Use Living Palm Wands
