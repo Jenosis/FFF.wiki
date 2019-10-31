@@ -97,3 +97,19 @@
 * Golden Chain
  Description: a golden chain used to climb
  How to Get: Drops from Pirates
+
+* Industrial Wax Block
+ Description: a white wax block
+ How to Get: Industrial Wax Bar at a Furance
+
+* Iris Platform
+ Description: a purple flowery platform
+ How to Get: Purple Flower Block at a Work Bench
+
+* Iron Brick
+ Description: a rusty metallic block
+ How to Get: Iron Ore and Stone at a Furnace
+
+*Jam Platform
+ Description: a yellow jam lid platform
+ How to Get: Jam at a Canning Station
