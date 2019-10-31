@@ -114,7 +114,7 @@
  Description: a rusty metallic block
  How to Get: Iron Ore and Stone at a Furnace
 
-* Jam Platform
+*  Jam Platform
  Description: a yellow jam lid platform
  How to Get: Jam at a Canning Station
 
