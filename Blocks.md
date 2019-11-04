@@ -122,6 +122,10 @@
  Description: a green seaweed block
  How to Get: Obtained from Seafoam Capsule
 
+* Laminated Flooring
+ Description: wooded planks
+ How to Get: Wood at a Work Bench
+
 * Lead Brick
  Description: a blue-ish metal brick
  How to Get: Lead Ore and Stone at a Furnace
@@ -141,3 +145,4 @@
 * Living Palm Wood/Leaf
  Description: yellow wood and green palm leaves
  How to Get: Use Living Palm Wands
+
