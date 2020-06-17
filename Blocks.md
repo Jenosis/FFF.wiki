@@ -146,3 +146,10 @@
  Description: yellow wood and green palm leaves
  How to Get: Use Living Palm Wands
 
+* Living Pearlwood Wood/Leaf
+ Description: light tan wood and colorful leaves
+ How to Get: Use Living Pearlwood Wands.The leaf wands have a variety of colors!
+
+* Living Shadewood Wood/Leaf
+  Description: Dark and red wood and leaves
+  How to Get: Use Living Shadewood Wands.
