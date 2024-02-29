@@ -7,6 +7,7 @@
 ![](https://i.imgur.com/2BVafZa.png) Game Hunter - a Town NPC who sells monster themed furniture in exchange for Monster Tokens. Can be moved in once a empty house is available.
 
 # Enemy NPCs
+(these currently only exist in the 1.3.5 version of FFF)
 ![](https://i.imgur.com/Lz9cvUf.png) Bubble - Spawns during the day on the surface rarely. Drops Bubble Blocks, Bubble Blow (Yoyo), and the Bubble Spell Book.
 
 ![](https://i.imgur.com/mA33BWw.png) Aquamarine Crawler - Calamity only Cross-content. Spawns in the Underground/Caverns any time. Drops Aquamarine gems.
